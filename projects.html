@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuva Tharak Peddi | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-bar"></div>
+    </div>
+
+    <!-- Animated Particles Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <a href="index.html" class="logo">Yuva<span>.</span></a>
+        <i class="fas fa-bars" id="menu-icon"></i>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="education.html">Education</a>
+            <a href="certifications.html">Certifications</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2 class="heading reveal">My <span>Projects</span></h2>
+        <div class="portfolio-container reveal">
+            
+            <div class="portfolio-box glass-card">
+                <div class="portfolio-img">
+                    <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=800&auto=format&fit=crop" alt="Helmet Alert System">
+                </div>
+                <div class="portfolio-content">
+                    <h4>Helmet Alert System</h4>
+                    <p>AI-based helmet detection system that verifies helmet usage before allowing vehicle ignition.</p>
+                    <div class="tech-stack">
+                        <span>YOLOv8</span><span>Python</span><span>OpenCV</span>
+                    </div>
+                    <div class="links">
+                        <a href="#" class="btn-small"><i class="fab fa-github"></i> Source</a>
+                        <a href="#" class="btn-small secondary"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="portfolio-box glass-card">
+                <div class="portfolio-img">
+                    <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=800&auto=format&fit=crop" alt="Vehicle Service System">
+                </div>
+                <div class="portfolio-content">
+                    <h4>Vehicle Service Management System</h4>
+                    <p>Web-based application for managing vehicle service bookings, service history, customer records, and billing.</p>
+                    <div class="tech-stack">
+                        <span>React JS</span><span>Java</span><span>Oracle SQL</span>
+                    </div>
+                    <div class="links">
+                        <a href="#" class="btn-small"><i class="fab fa-github"></i> Source</a>
+                        <a href="#" class="btn-small secondary"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <a href="index.html" class="footer-logo">Yuva<span>.</span></a>
+            <p>Building the future with code.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/yuva-tharak-peddi-0b6a28311/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/bighacke" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                <a href="https://x.com/home" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Yuva Tharak. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- Back to top button -->
+    <a href="#" class="back-to-top" id="backToTopBtn">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
